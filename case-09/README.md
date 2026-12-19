@@ -25,8 +25,6 @@ The historical NFL draft data used in this analysis came from nflverse.
 
 Source: https://github.com/nflverse/nflverse-data
 
-License:  https://github.com/nflverse/nflverse-data/blob/main/LICENSE
-
 The data was used to evaluate the historical value of draft picks.
 
 ## How to Reproduce the Analysis
